@@ -19,6 +19,9 @@ The application uses JavaScript-based logic involving rainfall and precipitation
 - CSS
 - JavaScript
 
+#for live website visit
+https://rock-shieldproject.vercel.app
+
 ## 🎯 Purpose
 
 The purpose of RockShield is to raise awareness about possible rockslide risks and demonstrate how weather-related measurements can be used in a simple web application for precautionary purposes.
